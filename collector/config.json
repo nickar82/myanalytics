@@ -1,0 +1,15 @@
+{
+  "sites": [
+    { "id": "flick", "name": "Flickhoney", "host": "flickhoney.com", "property": "567537576", "color": "#ffd400" },
+    { "id": "binge", "name": "BingeHoney", "host": "bingehoney.com", "property": "567606226", "color": "#ff7a1a" },
+    { "id": "level", "name": "LevelHoney", "host": "levelhoney.com", "property": "567548495", "color": "#3ddc84" },
+    { "id": "tune", "name": "TuneHoney", "host": "tunehoney.com", "property": "567591173", "color": "#4fb3ff" },
+    { "id": "uncut", "name": "UncutHoney", "host": "uncuthoney.com", "property": "567518310", "color": "#ff4d8d" },
+    { "id": "nickar", "name": "Nickar82", "host": "nickar82.com", "property": "567533734", "color": "#b28cff" }
+  ],
+  "youtube": ["@nickar82", "@AIchoes"],
+  "play": {
+    "bucket": "",
+    "names": { "com.aimmap.myapp": "AimMap" }
+  }
+}
