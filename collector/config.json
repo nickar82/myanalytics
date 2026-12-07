@@ -9,7 +9,7 @@
   ],
   "youtube": ["@nickar82", "@AIchoes"],
   "play": {
-    "bucket": "",
+    "bucket": "pubsite_prod_8830905187601187688",
     "names": { "com.aimmap.myapp": "AimMap" }
   }
 }
